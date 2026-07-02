@@ -1,0 +1,2 @@
+git branch -M main // name of the main branch
+git remobe -b // to know wher the remote repository goes
